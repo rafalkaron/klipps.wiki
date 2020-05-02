@@ -1,1 +1,1 @@
-Get back to [Klipps Home](https://github.com/rafalkaron/Klipps).
+Get back to [Klipps Readme](https://github.com/rafalkaron/Klipps).
