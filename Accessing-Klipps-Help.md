@@ -1,6 +1,6 @@
 *You access the built-in Klipps help by running Klipps with the `--help` argument.*
 
-*Procedure*
+**Procedure**
 1. Download the latest **Klipps** version for your operating system. See [Klipps Releases](https://github.com/rafalkaron/Klipps/releases).
 2. If needed, unzip **Klipps**.
 3. Depending on your operating system, do one of the following:
