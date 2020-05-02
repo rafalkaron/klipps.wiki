@@ -1,0 +1,1 @@
+Get back to [Klipps Home](https://github.com/rafalkaron/Klipps).
