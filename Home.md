@@ -1,1 +1,1 @@
-Welcome to the Klipps wiki!
+This wiki gathers procedures that you may need to use **Klips**.
