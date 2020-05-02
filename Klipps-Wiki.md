@@ -1,1 +1,0 @@
-This wiki gathers procedures that you may need to operate **Klips**.
