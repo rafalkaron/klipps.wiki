@@ -1,1 +1,0 @@
-Find procedures related to **Klipps** operation.
