@@ -2,7 +2,7 @@
 
 ### Procedure
 1. Double-click the script that you want to run.
-1. In the security prompt, click **Open**.
-
-### Troubleshooting
-* If the security prompt does not appear, see [making macOS Scripts Executable](https://github.com/rafalkaron/Klipps/wiki/Making-macOS-Scripts-Executable) and perform the procedure again.
+1. if the security prompt appears, click **Open**.
+1. If the security prompt does not appear, do the following:
+    1. Make the script executable. See [making macOS Scripts Executable](https://github.com/rafalkaron/Klipps/wiki/Making-macOS-Scripts-Executable).
+    1. Perform the procedure again.
