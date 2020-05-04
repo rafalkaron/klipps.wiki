@@ -1,7 +1,7 @@
 *You may need to accept security prompts to run an application or a script.*
 
 ### Procedure
-1. Double-click the app or script that you want to run.
+1. Double-click the app that you want to run.
 1. In the security prompt, click **Cancel**.
 1. Open the security and privacy settings by doing the following:
     1. Press **Cmd** and **Space**.
