@@ -1,9 +1,13 @@
 *You may need to accept security prompts to run an application or a script.*
 
 ### Procedure
-1. Double-click the app that you want to run.
-1. In the security prompt, click **Cancel**.  
-![](https://github.com/rafalkaron/Klipps/blob/master/media/docs/macos_security_prompt_1.png)
+1. Double-click the app or script that you want to run.
+1. Depending on the executable type, in the security prompt, do one of the following:
+    1. For apps, click **Cancel**.  
+    ![](https://github.com/rafalkaron/Klipps/blob/master/media/docs/macos_security_prompt_1.png)
+    1. For scripts, click **OK**.  
+    ![Script Security Prompt](https://github.com/rafalkaron/Klipps/blob/master/media/docs/macos_script_alternative.png)
+
 1. Open the security and privacy settings by doing the following:
     1. Press **Cmd** and **Space**.
     1. In the **Spotlight Search** dialog, enter `Security & Privacy`
