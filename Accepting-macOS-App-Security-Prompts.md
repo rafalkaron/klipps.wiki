@@ -2,9 +2,7 @@
 
 ### Procedure
 1. Double-click the app or script that you want to run.
-1. In the security prompt, do one of the following:
-   1. For an app, click **Cancel**.
-   1. For a script, click **OK**.
+1. In the security prompt, click **Cancel**.
 1. Open the security and privacy settings by doing the following:
     1. Press **Cmd** and **Space**.
     1. In the **Spotlight Search** dialog, enter `Security & Privacy`
