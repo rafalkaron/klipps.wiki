@@ -1,7 +1,7 @@
 *You may need to accept security prompts to run an application.*
 
-**Procedure**
-1. Double-click the file that you want to run.
+### Procedure
+1. Double-click an app that you want to run.
 1. In the security prompt, click **Cancel**.
 1. Press **Cmd** and **Space**.
 1. In the **Spotlight Search** dialog, enter: `Security & Privacy`
