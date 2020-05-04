@@ -1,4 +1,4 @@
-*macOS scripts need to be executable to run.*
+*You can only run executable macOS scripts.*
 
 ### Before you begin
 * If needed, download a macOS script that you want to run.
@@ -7,15 +7,17 @@
     1. Press **Cmd** and **Space**.
     1. Enter `terminal.app`
     1. Press **Enter**.
-1. At the prompt, enter `chmod 755 *<script_filepath>*`
-**Where:** *<script_filepath>* is the path to the script that you want to make executable.
-**Example:** `chmod 755 /users/*<your_user_name>*/Downloads/ModestHost`
+1. At the prompt, enter `chmod 755 *<script_filepath>*`. 
+**Where:** *<script_filepath>* is the path to the script that you want to make executable.  
+**Tip:** You can drag-and-drop files into the **Terminal** window to quickly enter the file paths. ![Dragging and Dropping Files into Terminal](https://github.com/rafalkaron/Klipps/blob/master/media/docs/chmod%20755.gif)
+**Example:** `chmod 755 /users/*<your_user_name>*/Downloads/<script>`
 
 ### Next steps
 1. To run the script, double-click the script that you made executable.
 1. Accept every security prompt.
 
 ### Troubleshooting
-1. If the script still does not run, at the prompt, enter `xattr -rc <script_filepath>`
-**Where:** *<script_filepath>* is the path to the script that you want to make executable.
+1. If the script still does not run, at the prompt, enter `xattr -rc <script_filepath>`. 
+**Where:** *<script_filepath>* is the path to the script that you want to make executable.  
+**Example:** `chmod 755 /users/*<your_user_name>*/Downloads/<script>`
 2. Double-click the script.
