@@ -4,7 +4,6 @@
 1. Double-click the app or script that you want to run.
 1. In the security prompt, do one of the following:
    1. For an app, click **Cancel**.
-   1. For a script, if available, click **Open** and finish the procedure.
    1. For a script, click **OK**.
 1. Open the security and privacy settings by doing the following:
     1. Press **Cmd** and **Space**.
