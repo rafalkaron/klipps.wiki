@@ -9,7 +9,7 @@
     1. Press **Enter**.
 1. At the prompt, enter `chmod 755 *<script_filepath>*`. 
 **Where:** *<script_filepath>* is the path to the script that you want to make executable.  
-**Tip:** You can drag-and-drop files into the **Terminal** window to quickly enter file paths. ![Dragging and Dropping Files into Terminal](https://github.com/rafalkaron/Klipps/blob/master/media/docs/chmod%20755.gif)
+**Tip:** You can drag-and-drop a file into the **Terminal** window to quickly enter its file path. ![Dragging and Dropping Files into Terminal](https://github.com/rafalkaron/Klipps/blob/master/media/docs/chmod%20755.gif)
 **Example:** `chmod 755 /users/*<your_user_name>*/Downloads/<script>`
 
 ### Next steps
