@@ -14,7 +14,7 @@
 
 ### Next steps
 1. To run the script, double-click the script that you made executable.
-1. Accept every security prompt. For more information, see [Accepting macOS Script Security Prompts](https://github.com/rafalkaron/Klipps/wiki/Accepting-macOS-Script-Security-Prompts).
+1. Accept every security prompt. See [Accepting macOS Script Security Prompts](https://github.com/rafalkaron/Klipps/wiki/Accepting-macOS-Script-Security-Prompts).
 
 ### Troubleshooting
 1. If the script still does not run, at the prompt, enter `xattr -rc <script_filepath>`. 
