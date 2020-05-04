@@ -21,4 +21,4 @@
 **Where:** *<script_filepath>* is the path to the script that you want to make executable.  
 **Example:** `chmod 755 /users/*<your_user_name>*/Downloads/<script>`
 2. To run the script, double click the script that you made executable.
-1. If needed, accept every security prompt. See [Accepting macOS Script Security Prompts](https://github.com/rafalkaron/Klipps/wiki/Accepting-macOS-Script-Security-Prompts).
+1. If needed, accept every security prompt. See [Accepting macOS Security Prompts](https://github.com/rafalkaron/Klipps/wiki/Accepting-macOS-Security-Prompts).
