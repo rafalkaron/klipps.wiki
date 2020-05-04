@@ -6,8 +6,8 @@
     1. For apps, click **Cancel**.  
     ![](https://github.com/rafalkaron/Klipps/blob/master/media/docs/macos_security_prompt_1.png)
     1. For scripts, click **OK**.  
+    **Important:** If the prompt does not appear, make the script executable. See [making macOS Scripts Executable](https://github.com/rafalkaron/Klipps/wiki/Making-macOS-Scripts-Executable).  
     ![Script Security Prompt](https://github.com/rafalkaron/Klipps/blob/master/media/docs/macos_script_alternative.png)
-
 1. Open the security and privacy settings by doing the following:
     1. Press **Cmd** and **Space**.
     1. In the **Spotlight Search** dialog, enter `Security & Privacy`
