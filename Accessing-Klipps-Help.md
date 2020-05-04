@@ -1,7 +1,7 @@
 *You access the built-in Klipps help by running Klipps with the `--help` argument.*
 
 **Procedure**
-1. Download the latest **Klipps** version for your operating system. See [Klipps Releases](https://github.com/rafalkaron/Klipps/releases).
+1. Download the latest **Klipps** version for your operating system. See [Klipps Releases](https://github.com/rafalkaron/Klipps/releases).  
 **Important:** For macOS, you need to download the **Klipps Script**, not the **Klipps App**.
 2. Unzip **Klipps**.
 3. Depending on your operating system, do one of the following:
